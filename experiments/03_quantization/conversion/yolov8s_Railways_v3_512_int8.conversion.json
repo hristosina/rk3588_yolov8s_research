@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-12-14T17:13:50.085576+03:00",
+  "host": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "rknn_toolkit2": "2.5.0",
+  "target": "rk3588",
+  "dtype_request": "i8",
+  "do_quantization": true,
+  "configuration": {
+    "mean_values": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "std_values": [
+      [
+        255,
+        255,
+        255
+      ]
+    ],
+    "target_platform": "rk3588",
+    "quantized_dtype": "asymmetric_quantized-8",
+    "quantized_algorithm": "normal",
+    "quantized_method": "channel",
+    "quant_img_RGB2BGR": false
+  },
+  "calibration_dataset": "${PREPARING_ROOT}/calibration/yolov8s_512_seed20261214/dataset.txt",
+  "calibration_count": 300,
+  "onnx": {
+    "path": "${PREPARING_ROOT}/yolov8s/exports/yolov8s_Railways_v3_512_int8.onnx",
+    "sha256": "d578691eb03b541ee0d2d75e755e28c656d50165add2aa3bcc5daedadca5024c"
+  },
+  "rknn": {
+    "path": "${PREPARING_ROOT}/yolov8s/exports/yolov8s_Railways_v3_512_int8.rknn",
+    "size_bytes": 12415560,
+    "sha256": "b09ee81fb7fa2db1802b98cf740ae748bfeee4db280d60d4350400be8bd6a545"
+  }
+}

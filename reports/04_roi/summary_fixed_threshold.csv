@@ -1,0 +1,3 @@
+mode,baseline_tp,baseline_fp,baseline_fn,variant_tp,variant_fp,variant_fn,correct_baseline_detections_suppressed,images,variant_precision,variant_recall,baseline_precision,baseline_recall
+hard,381,450,536,381,424,536,0,6439,0.47329192546583854,0.4154852780806979,0.4584837545126354,0.4154852780806979
+soft,381,450,536,381,422,536,0,6439,0.47447073474470736,0.4154852780806979,0.4584837545126354,0.4154852780806979

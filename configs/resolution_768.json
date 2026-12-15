@@ -1,0 +1,5 @@
+{
+  "class_names": ["person", "rails", "train", "vehicle"],
+  "input_size": 768,
+  "models": [{"id": "yolov8s", "display_name": "YOLOv8s 768x768", "filename": "yolov8s_Railways_v3_768.rknn", "preprocess": "letterbox_uint8_114", "postprocess": "yolov8_dfl"}]
+}

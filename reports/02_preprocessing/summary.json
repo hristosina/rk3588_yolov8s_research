@@ -1,0 +1,12 @@
+{
+  "baseline": "YOLOv8s 512x512 without enhancement",
+  "methods": [
+    "baseline",
+    "gamma",
+    "clahe",
+    "dcp"
+  ],
+  "quality_delta_unit": "percentage points",
+  "performance_delta_unit": "percent",
+  "max_detections": 300
+}

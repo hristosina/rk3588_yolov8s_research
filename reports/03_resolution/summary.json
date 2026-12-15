@@ -1,0 +1,15 @@
+{
+  "baseline_resolution": 768,
+  "resolutions": [
+    768,
+    640,
+    512
+  ],
+  "max_detections": 300,
+  "files": [
+    "summary_timing.csv",
+    "summary_quality.csv",
+    "summary_classes.csv",
+    "summary_scenarios.csv"
+  ]
+}

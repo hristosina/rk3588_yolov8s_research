@@ -1,0 +1,26 @@
+{
+  "experiment": "04_roi_gt_diagnostic",
+  "description": "Diagnostic upper-bound experiment: per-image ground-truth rails boxes constrain train detections",
+  "rail_source": "ground_truth",
+  "rail_class_id": 1,
+  "train_class_id": 2,
+  "rail_confidence_threshold": 0.05,
+  "max_rail_regions": 5,
+  "rail_expansion": {
+    "x_fraction": 0.15,
+    "top_fraction": 0.50,
+    "bottom_fraction": 0.15
+  },
+  "train_bottom_fraction": 0.25,
+  "hard_min_match": 0.15,
+  "soft_full_match": 0.50,
+  "soft_min_factor": 0.10,
+  "soft_power": 1.0,
+  "fixed_confidence": 0.25,
+  "matching_iou": 0.50,
+  "max_detections": 300,
+  "fallback_when_no_rails": "keep_original_train_detections",
+  "parameter_selection_split": "copied_unchanged_from_dynamic_roi",
+  "diagnostic_only": true,
+  "deployment_ready": false
+}

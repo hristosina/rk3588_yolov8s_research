@@ -1,0 +1,39 @@
+{
+  "max_detections": 300,
+  "quality_delta_unit": "percentage points",
+  "performance": [
+    {
+      "mode": "baseline",
+      "roi_mean_ms": 0.0,
+      "baseline_total_mean_ms": 36.91378657804007,
+      "estimated_total_mean_ms": 36.91378657804007,
+      "total_time_change_percent": 0.0,
+      "estimated_fps": 27.09014958099416,
+      "fps_change_percent": 0.0,
+      "images_without_reliable_rails": 2913,
+      "missing_rails_fraction": 0.45239944090697315
+    },
+    {
+      "mode": "hard",
+      "roi_mean_ms": 0.04747562820313713,
+      "baseline_total_mean_ms": 36.91378657804007,
+      "estimated_total_mean_ms": 36.961262206243205,
+      "total_time_change_percent": 0.12861218694746324,
+      "estimated_fps": 27.055353099686293,
+      "fps_change_percent": -0.12844698846654623,
+      "images_without_reliable_rails": 2913,
+      "missing_rails_fraction": 0.45239944090697315
+    },
+    {
+      "mode": "soft",
+      "roi_mean_ms": 0.04819480462804783,
+      "baseline_total_mean_ms": 36.91378657804007,
+      "estimated_total_mean_ms": 36.961981382668114,
+      "total_time_change_percent": 0.13056044664006006,
+      "estimated_fps": 27.05482667844509,
+      "fps_change_percent": -0.13039020860133865,
+      "images_without_reliable_rails": 2913,
+      "missing_rails_fraction": 0.45239944090697315
+    }
+  ]
+}

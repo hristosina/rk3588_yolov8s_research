@@ -1,0 +1,86 @@
+{
+  "experiment": "diagnostic_gt_roi",
+  "deployment_ready": false,
+  "test_images": {
+    "baseline": 6439,
+    "dynamic_hard": 6439,
+    "dynamic_soft": 6439,
+    "gt_hard": 6439,
+    "gt_soft": 6439
+  },
+  "max_detections": 300,
+  "quality_delta_unit": "percentage points",
+  "performance": [
+    {
+      "mode": "baseline",
+      "images": 6439,
+      "roi_mean_ms": 0.0,
+      "roi_median_ms": 0.0,
+      "roi_p95_ms": 0.0,
+      "roi_p99_ms": 0.0,
+      "baseline_total_mean_ms": 36.91378657804007,
+      "estimated_total_mean_ms": 36.91378657804007,
+      "estimated_fps": 27.09014958099416,
+      "fps_change_percent": 0.0,
+      "images_without_rails_roi": 2913,
+      "missing_rails_fraction": 0.45239944090697315
+    },
+    {
+      "mode": "dynamic_hard",
+      "images": 6439,
+      "roi_mean_ms": 0.04747562820313713,
+      "roi_median_ms": 0.037041,
+      "roi_p95_ms": 0.109083,
+      "roi_p99_ms": 0.15086207999999993,
+      "baseline_total_mean_ms": 36.91378657804007,
+      "estimated_total_mean_ms": 36.961262206243205,
+      "estimated_fps": 27.055353099686293,
+      "fps_change_percent": -0.12844698846654623,
+      "images_without_rails_roi": 2913,
+      "missing_rails_fraction": 0.45239944090697315
+    },
+    {
+      "mode": "dynamic_soft",
+      "images": 6439,
+      "roi_mean_ms": 0.04819480462804783,
+      "roi_median_ms": 0.036751,
+      "roi_p95_ms": 0.117833,
+      "roi_p99_ms": 0.1618344999999999,
+      "baseline_total_mean_ms": 36.91378657804007,
+      "estimated_total_mean_ms": 36.961981382668114,
+      "estimated_fps": 27.05482667844509,
+      "fps_change_percent": -0.13039020860133865,
+      "images_without_rails_roi": 2913,
+      "missing_rails_fraction": 0.45239944090697315
+    },
+    {
+      "mode": "gt_hard",
+      "images": 6439,
+      "roi_mean_ms": 0.14644051312315579,
+      "roi_median_ms": 0.142334,
+      "roi_p95_ms": 0.217001,
+      "roi_p99_ms": 0.24576441999999998,
+      "baseline_total_mean_ms": 36.91378657804007,
+      "estimated_total_mean_ms": 37.06022709116322,
+      "estimated_fps": 26.983105029014887,
+      "fps_change_percent": -0.39514197461049116,
+      "images_without_rails_roi": 467,
+      "missing_rails_fraction": 0.07252678987420406
+    },
+    {
+      "mode": "gt_soft",
+      "images": 6439,
+      "roi_mean_ms": 0.1453854966609722,
+      "roi_median_ms": 0.140583,
+      "roi_p95_ms": 0.221959,
+      "roi_p99_ms": 0.25247242,
+      "baseline_total_mean_ms": 36.91378657804007,
+      "estimated_total_mean_ms": 37.05917207470104,
+      "estimated_fps": 26.98387319566332,
+      "fps_change_percent": -0.3923063806388183,
+      "images_without_rails_roi": 467,
+      "missing_rails_fraction": 0.07252678987420406
+    }
+  ],
+  "note": "GT ROI reads per-image test ground truth rails and is an oracle-style diagnostic upper bound, not an automatic deployment mode."
+}

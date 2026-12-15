@@ -1,0 +1,5 @@
+{
+  "description": "Populate only from validation/video calibration predictions; never from test labels or test metrics",
+  "coordinate_format": "normalized_xyxy",
+  "regions": []
+}

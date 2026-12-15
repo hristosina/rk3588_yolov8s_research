@@ -1,0 +1,13 @@
+{
+  "experiment": "02_preprocessing",
+  "class_names": ["person", "rails", "train", "vehicle"],
+  "input_size": 512,
+  "models": [{
+    "id": "yolov8s",
+    "display_name": "YOLOv8s 512x512 | gamma 0.70",
+    "filename": "yolov8s_Railways_v3_512.rknn",
+    "preprocess": "letterbox_uint8_114",
+    "enhancement": {"method": "gamma", "gamma": 0.70},
+    "postprocess": "yolov8_dfl"
+  }]
+}
